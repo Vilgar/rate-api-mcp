@@ -1,0 +1,49 @@
+{
+  "name": "@rate-api/mcp",
+  "version": "1.1.1",
+  "mcpName": "com.rate-api/mcp",
+  "description": "Model Context Protocol (MCP) server for the Rate-API.com exchange-rate API: gives Claude and other AI assistants currency rates, conversion, historical data, time series and crypto prices.",
+  "author": "Vilgar <digitalbrainsam@gmail.com>",
+  "type": "module",
+  "bin": {
+    "rate-api-mcp": "index.js"
+  },
+  "main": "index.js",
+  "files": [
+    "index.js",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "start": "node index.js",
+    "inspect": "npx @modelcontextprotocol/inspector node index.js"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "exchange-rates",
+    "currency",
+    "forex",
+    "claude",
+    "ai",
+    "rate-api",
+    "mcp-server",
+    "fx",
+    "finance"
+  ],
+  "license": "MIT",
+  "homepage": "https://rate-api.com/docs/api",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Vilgar/rate-api-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Vilgar/rate-api-mcp/issues"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0"
+  }
+}

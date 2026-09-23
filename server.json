@@ -1,0 +1,44 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.rate-api/mcp",
+  "title": "Rate-API",
+  "description": "Exchange rates for 160+ currencies: latest, conversion, history, time series, crypto and metals",
+  "version": "1.1.1",
+  "websiteUrl": "https://rate-api.com/docs/api",
+  "repository": {
+    "url": "https://github.com/Vilgar/rate-api-mcp",
+    "source": "github"
+  },
+  "icons": [
+    { "src": "https://rate-api.com/favicon.svg", "mimeType": "image/svg+xml", "sizes": ["any"] }
+  ],
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "@rate-api/mcp",
+      "version": "1.1.1",
+      "transport": { "type": "stdio" },
+      "environmentVariables": [
+        {
+          "name": "RATE_API_KEY",
+          "description": "Your Rate-API key. Free key (2,500 requests/month) at https://rate-api.com/register",
+          "isRequired": true,
+          "isSecret": true
+        },
+        {
+          "name": "RATE_API_BASE_URL",
+          "description": "Override the API base URL",
+          "default": "https://rate-api.com",
+          "isRequired": false
+        },
+        {
+          "name": "RATE_API_TIMEOUT_MS",
+          "description": "Per-request timeout in milliseconds",
+          "default": "15000",
+          "format": "number",
+          "isRequired": false
+        }
+      ]
+    }
+  ]
+}
