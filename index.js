@@ -122,7 +122,7 @@ const TOOLS = [
   },
   {
     name: "get_historical_rates",
-    description: "Get exchange rates for a specific past date (YYYY-MM-DD). Requires Pro plan or higher.",
+    description: "Get exchange rates for a past date (YYYY-MM-DD). Weekends and holidays have no rates of their own, so those return the nearest earlier business day: `date` is the day the rates are for, and `requested_date` is the day asked about. Requires Pro plan or higher.",
     needsKey: true,
     inputSchema: {
       type: "object",
@@ -133,7 +133,7 @@ const TOOLS = [
       },
       required: ["date"],
     },
-    call: (a) => apiGet("/api/v1/{key}/historical", { date: a.date, base: a.base, symbols: a.symbols }),
+    call: (a) => apiGet("/api/v1/{key}/historical", { date: a.date, base: a.base, symbols: a.symbols, fallback: "previous" }),
   },
   {
     name: "get_timeseries_rates",

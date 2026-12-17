@@ -3,21 +3,29 @@
   "name": "com.rate-api/mcp",
   "title": "Rate-API",
   "description": "Exchange rates for 160+ currencies: latest, conversion, history, time series, crypto and metals",
-  "version": "1.1.1",
+  "version": "1.2.2",
   "websiteUrl": "https://rate-api.com/docs/api",
   "repository": {
     "url": "https://github.com/Vilgar/rate-api-mcp",
     "source": "github"
   },
   "icons": [
-    { "src": "https://rate-api.com/favicon.svg", "mimeType": "image/svg+xml", "sizes": ["any"] }
+    {
+      "src": "https://rate-api.com/favicon.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": [
+        "any"
+      ]
+    }
   ],
   "packages": [
     {
       "registryType": "npm",
       "identifier": "@rate-api/mcp",
-      "version": "1.1.1",
-      "transport": { "type": "stdio" },
+      "version": "1.1.2",
+      "transport": {
+        "type": "stdio"
+      },
       "environmentVariables": [
         {
           "name": "RATE_API_KEY",
@@ -37,6 +45,24 @@
           "default": "15000",
           "format": "number",
           "isRequired": false
+        }
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://rate-api.com/mcp/oauth"
+    },
+    {
+      "type": "streamable-http",
+      "url": "https://rate-api.com/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Bearer YOUR_API_KEY. Free key at https://rate-api.com/register",
+          "isRequired": true,
+          "isSecret": true
         }
       ]
     }

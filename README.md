@@ -5,8 +5,8 @@
 
 The official [Model Context Protocol](https://modelcontextprotocol.io) server for
 [Rate-API.com](https://rate-api.com). It gives Claude and other MCP clients
-exchange rates for 160+ currencies (updated hourly), currency conversion,
-historical rates, daily time series and fluctuation, crypto, precious-metal and
+exchange rates for 160+ currencies (checked hourly),
+currency conversion, historical rates, daily time series and fluctuation, crypto, precious-metal and
 end-of-day stock prices, usage and quota checks, and rate alerts.
 
 Once connected, you can just ask: *"What's 250 EUR in Japanese yen?"* or
