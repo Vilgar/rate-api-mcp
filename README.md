@@ -40,6 +40,16 @@ Enterprise. Calling a tool your plan doesn't include returns the API's
 `feature_not_available` error, so the assistant can tell you which plan it needs.
 See [pricing](https://rate-api.com/pricing).
 
+## Use it without installing anything
+
+- **ChatGPT**: add the [Rate-API plugin](https://chatgpt.com/plugins/plugin_asdk_app_6b229ec20b888191bd4c47a0632b8e5f).
+- **Claude**: find Rate-API in the [Claude directory](https://claude.ai/directory).
+- **Any client that supports remote MCP servers**: use `https://rate-api.com/mcp/oauth` and sign in,
+  or `https://rate-api.com/mcp` with an `Authorization: Bearer YOUR_KEY` header.
+
+Step-by-step setup for each app is at <https://rate-api.com/ai>. To run the server on your own
+machine instead, follow the steps below.
+
 ## Setup
 
 You need an API key. The free plan (2,500 requests/month, no card) is at
